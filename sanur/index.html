@@ -261,6 +261,14 @@ dialog.om::backdrop{background:#1c1b3899;backdrop-filter:blur(4px)}
 #outlets{display:block;position:relative;top:-16px}
 .map{width:100%;height:360px;border:0;border-radius:24px}
 @media(min-width:820px){.hero .facts{margin-bottom:30px}html[lang=id] .hero.main h1{font-size:clamp(36px,3.9vw,58px)}}
+/* v23: visual kanan web area dibesarkan seperti web utama */
+.hero:not(.main) .port{width:min(440px,84%)}
+.hero:not(.main) .port .miss{height:calc(83% + var(--sink))}
+@media(min-width:820px){
+.hero:not(.main) .wrap{grid-template-columns:1fr 1fr}
+.hero:not(.main) .port{width:min(520px,100%)}
+.hero:not(.main) .port .candi{--gap:31%}}
+@media(min-width:820px) and (max-width:1150px){.hero:not(.main) .port{width:min(520px,96%)}}
 :root{--sea:#8a4f8f}.hero{background:linear-gradient(150deg,#fff0c6,#ffdcc8 40%,#fbdfea 72%,#e7e1fb)}.pgal{--g1:#fff0c6;--g2:#fbdfea}.final{background:linear-gradient(120deg,#e7e1fb,#fbdfea,#fff0c6)}.how{background:linear-gradient(#ffdcc866,#fff0c655)}.hero{isolation:isolate}.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(../assets/bt-sanur.webp) center top/720px repeat;opacity:.07}@media(max-width:819px){.hero::before{background-size:480px;opacity:.06}}</style></head><body class="ar">
 <header><div class="wrap"><a class="logo" href="../index.html"><img src="../assets/logo.png" alt="" width="44" height="44">Bali Fast Sanur</a><nav><a href="#prices" data-t="menu_price">Prices</a><a href="#how" data-t="menu_how">How it works</a><a href="#areas" data-t="menu_area">Areas</a></nav>
 <div class="lang"><button type="button" data-l="en">EN</button><button type="button" data-l="id">ID</button></div></div></header>
